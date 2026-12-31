@@ -6,8 +6,8 @@
 
 ![](uni.png)
 
-I am a full professor for **machine learning** in the [Department of Artificial Intelligence and Human Interfaces (AIHI)](https://plus.ac.at/aihi) at the
-[University of Salzburg (PLUS)](https://www.uni-salzburg.at/), Austria (and currently deputy head of the department). Prior to that, I was part of the medical imaging and computer vision group at [Kitware Inc.](https://www.kitware.com/), North Carolina, USA. My research spans multiple areas, but mostly focusses on **theoretical** (and practical :) aspects of learning methods that allow to leverage and control structural characteristics of data. I am also a member of the [ELLIS society](https://ellis.eu).
+I am a full professor of **machine learning** in the [Department of Artificial Intelligence and Human Interfaces (AIHI)](https://plus.ac.at/aihi) at the
+[University of Salzburg (PLUS)](https://www.uni-salzburg.at/), Austria (and currently deputy head of the department). Prior to that, I was part of the medical imaging and computer vision group at [Kitware Inc.](https://www.kitware.com/), North Carolina, USA. My research spans multiple areas, but mostly focuses on **theoretical** (and practical :) aspects of learning methods that allow to leverage and control structural characteristics of data. I am also a member of the [ELLIS Society](https://ellis.eu).
 
 ## News
 
@@ -17,9 +17,9 @@ I am a full professor for **machine learning** in the [Department of Artificial 
 
 - **June 2026**: Our new preprint *Learning Topological Representations for Molecular Dynamics* is finally on [arXiv](https://arxiv.org/abs/2606.14737). Congrats to Dominik, Florian, and Martin!     
 
-- **Sep. 2025**: Happy to announce that our [flooder](https://github.com/plus-rkwitt/flooder) paper, entitled *The Flood Complex: Large-Scale Persistent Homology on Millions of Points* will be presented at [NeurIPS](https://neurips.cc/) this year in San Diego. Congrats to Florian, Paolo, Martin and Stefan!       
+- **Sept. 2025**: Happy to announce that our [flooder](https://github.com/plus-rkwitt/flooder) paper, entitled *The Flood Complex: Large-Scale Persistent Homology on Millions of Points* will be presented at [NeurIPS](https://neurips.cc/) this year in San Diego. Congrats to Florian, Paolo, Martin and Stefan!       
 
-- **Aug. 2025**: Thrilled to welcome [Dominik Geng](https://www.linkedin.com/in/dominik-geng-269253262/) in my group as a new PhD student, hailing from the University of Heidelberg. Looking forward to great stuff coming in the next months and years!     
+- **Aug. 2025**: Thrilled to welcome [Dominik Geng](https://www.linkedin.com/in/dominik-geng-269253262/) to my group as a new PhD student, hailing from the University of Heidelberg. Looking forward to great stuff coming in the next months and years!     
 
 - **Aug. 2025**: We have released our v1.0rc3 of [flooder](https://github.com/plus-rkwitt/flooder), a lightweight Python package to compute persistent homology on millions of points in low-dimensional Euclidean space. Check it out (`pip install flooder`) - Preprint coming soon (on arXiv)!      
 
@@ -29,7 +29,7 @@ I am a full professor for **machine learning** in the [Department of Artificial 
 
 - **Feb. 2025**: Sebastian Zeng successfully defended his PhD thesis - Congrats Sebastian!    
 
-- **September 2024**: *Neural Persistence Dynamics* will be presented at [NeurIPS](https://neurips.cc/) this year! A great collaboration between my group and Stefan Huber's group at the FH Salzburg; congrats to Sebastian, Florian and Martin! Preprint on [arXiv](https://arxiv.org/abs/2405.15732)
+- **Sept. 2024**: *Neural Persistence Dynamics* will be presented at [NeurIPS](https://neurips.cc/) this year! A great collaboration between my group and Stefan Huber's group at the FH Salzburg; congrats to Sebastian, Florian and Martin! Preprint on [arXiv](https://arxiv.org/abs/2405.15732)
 
 - **June 2024**: *uniGradICON: A Foundation Model for Medical Image Registration* will be presented at [MICCAI '24](https://conferences.miccai.org/2024/en/) - Congrats Lin and Hastings!
 
@@ -43,26 +43,26 @@ with F. Graf, M. Uray, S. Huber and myself (code to be released soon - stay tune
 - **Feb. 2024**: Our position paper *Challenges and Opportunities in Topological Deep Learning* with a lot of great 
 authors (from various communities) is available on [arXiv](https://arxiv.org/abs/2402.08871) 
 
-- **September 2023**: *Latent SDEs on Homogeneous Spaces* got *accepted at [NeurIPS '23](https://nips.cc/)* - see our preprint on [arXiv](https://arxiv.org/abs/2306.16248) - congrats Sebastian Zeng and Florian Graf      
+- **Sept. 2023**: *Latent SDEs on Homogeneous Spaces* got *accepted at [NeurIPS '23](https://nips.cc/)* - see our preprint on [arXiv](https://arxiv.org/abs/2306.16248) - congrats Sebastian Zeng and Florian Graf      
 
-- **July 2023**: Checkout my group's latest work on *Latent SDEs on Homogeneous Spaces* on [arXiv](https://arxiv.org/abs/2306.16248) - joint work with Sebastian Zeng and Florian Graf
+- **July 2023**: Check out my group's latest work on *Latent SDEs on Homogeneous Spaces* on [arXiv](https://arxiv.org/abs/2306.16248) - joint work with Sebastian Zeng and Florian Graf
 
 
-- **July 2023**: *Multistep Inverse Consistency by Construction* by Hastings Greer, Lin Tian, F.X.-Vialard, myself, Sylvain Bouix, R. Estépar, R. Rushmore and M. Niethammer got *accepted at [MICCAI '23](https://conferences.miccai.org/2023/en/)* - checkout the preprint on [arXiv](https://arxiv.org/abs/2305.00087)   
+- **July 2023**: *Multistep Inverse Consistency by Construction* by Hastings Greer, Lin Tian, F.X.-Vialard, myself, Sylvain Bouix, R. Estépar, R. Rushmore and M. Niethammer got *accepted at [MICCAI '23](https://conferences.miccai.org/2023/en/)* - check out the preprint on [arXiv](https://arxiv.org/abs/2305.00087)   
 
-- **February 2023**: *GradICON: Approximate Diffeomorphisms via Gradient Inverse Consistency* by Hastings Greer, Lin Tian, F.X.-Vialard, myself, R. Estépar, R. Rushmore, N. Makris, S. Bouix and M. Niethammer got *accepted at [CVPR '23](https://cvpr2023.thecvf.com/)*    
+- **Feb. 2023**: *GradICON: Approximate Diffeomorphisms via Gradient Inverse Consistency* by Hastings Greer, Lin Tian, F.X.-Vialard, myself, R. Estépar, R. Rushmore, N. Makris, S. Bouix and M. Niethammer got *accepted at [CVPR '23](https://cvpr2023.thecvf.com/)*    
 
-- **November 2022**: Check out our latest preprint *GradICON: Approximate Diffeomorphisms via Gradient Inverse Consistency* by Hastings Greer, Lin Tian, F.X.-Vialard, myself, R. Estépar, R. Rushmore, N. Makris, S. Bouix and M. Niethammer on [arXiv](https://arxiv.org/pdf/2206.05897.pdf)
+- **Nov. 2022**: Check out our latest preprint *GradICON: Approximate Diffeomorphisms via Gradient Inverse Consistency* by Hastings Greer, Lin Tian, F.X.-Vialard, myself, R. Estépar, R. Rushmore, N. Makris, S. Bouix and M. Niethammer on [arXiv](https://arxiv.org/pdf/2206.05897.pdf)
 
-- **September 2022**: Check out our latest work *On Measuring Excess Capacity in Neural Networks* on [arXiv](https://arxiv.org/abs/2202.08070) - a joint effort of Florian Graf, Sebastian Zeng, Bastian Rieck, Marc Niethammer and myself - *now accepted at [NeurIPS '22](https://nips.cc/Conferences/2022/Schedule?showEvent=53355)*
+- **Sept. 2022**: Check out our latest work *On Measuring Excess Capacity in Neural Networks* on [arXiv](https://arxiv.org/abs/2202.08070) - a joint effort of Florian Graf, Sebastian Zeng, Bastian Rieck, Marc Niethammer and myself - *now accepted at [NeurIPS '22](https://nips.cc/Conferences/2022/Schedule?showEvent=53355)*
 
-- **August 2022**: My group hosted the [Biannual Austrian TDA meeting](https://biannual-austrian-tda.github.io/) this year, a joint effort by Herbert Edelsbrunner (IST Austria), Michael Kerber (TU Graz) and myself. Great meeting and great talks!
+- **Aug. 2022**: My group hosted the [Biannual Austrian TDA meeting](https://biannual-austrian-tda.github.io/) this year, a joint effort by Herbert Edelsbrunner (IST Austria), Michael Kerber (TU Graz) and myself. Great meeting and great talks!
 
-- **January 2022**: As of 01/2022, I will serve as deputy head of the newly founded *Department of Artificial Intelligence and Human Interfaces (AIHI)* at the University of Salzburg.
+- **Jan. 2022**: As of 01/2022, I will serve as deputy head of the newly founded *Department of Artificial Intelligence and Human Interfaces (AIHI)* at the University of Salzburg.
 
-- **September 2021**: I gave a talk within the [Thematic Mini-Conference on Computational Topology and Machine Learning](https://www3.math.tu-berlin.de/mathplus/TES-Summer2021/) at the TU Berlin - Slides are available [here](http://www.rkwitt.org/media/files/TUBerlin_270921.pdf)
+- **Sept. 2021**: I gave a talk within the [Thematic Mini-Conference on Computational Topology and Machine Learning](https://www3.math.tu-berlin.de/mathplus/TES-Summer2021/) at the TU Berlin - Slides are available [here](http://www.rkwitt.org/media/files/TUBerlin_270921.pdf)
 
-- **September 2021**: Sebastian Zeng's paper *Topological Attention for Time Series Forecasting* has been accepted at [NeurIPS '21](https://nips.cc/Conferences/2021/) - joint work with F. Graf, C. Hofer and myself   
+- **Sept. 2021**: Sebastian Zeng's paper *Topological Attention for Time Series Forecasting* has been accepted at [NeurIPS '21](https://nips.cc/Conferences/2021/) - joint work with F. Graf, C. Hofer and myself   
 
 - **July 2021**: Hastings Greer's paper *ICON: Learning Regular Maps Through Inverse Consistency* has been accepted at [ICCV '21](http://iccv2021.thecvf.com/home) - joint work with Marc Niethammer, F.-X. Vialard and myself
 
@@ -70,11 +70,11 @@ authors (from various communities) is available on [arXiv](https://arxiv.org/abs
 
 - **May 2021**: One paper accepted (as long presentation) at [ICML '21](https://icml.cc/) (congrats Chris and Florian)      
 
-- **February 2021**: Our new preprint *Dissecting Supervised Contrastive Learning* (joint work with F. Graf, C. Hofer and M. Niethammer) is available at [here](https://arxiv.org/abs/2102.08817)
+- **Feb. 2021**: Our new preprint *Dissecting Supervised Contrastive Learning* (joint work with F. Graf, C. Hofer and M. Niethammer) is available at [here](https://arxiv.org/abs/2102.08817)
 
-- **September 2020**: One paper (joint work with S. Wei, F.-X. Vialard and M. Niethammer) accepted (as oral) for [NeurIPS '20](https://neurips.cc)
+- **Sept. 2020**: One paper (joint work with S. Wei, F.-X. Vialard and M. Niethammer) accepted (as oral) for [NeurIPS '20](https://neurips.cc)
 
-- **August 2020**: We will be organizing a [NeurIPS '20](https://nips.cc/Conferences/2020/) workshop on [Topological Data Analysis and Beyond](https://nips.cc/Conferences/2020/Schedule?showEvent=16159) (with B. Rieck, F. Chazal, S. Krishnaswamy, K.N. Ramamurthy, Y. Umeda and G. Wolf)
+- **Aug. 2020**: We will be organizing a [NeurIPS '20](https://nips.cc/Conferences/2020/) workshop on [Topological Data Analysis and Beyond](https://nips.cc/Conferences/2020/Schedule?showEvent=16159) (with B. Rieck, F. Chazal, S. Krishnaswamy, K.N. Ramamurthy, Y. Umeda and G. Wolf)
 
 - **June 2020**: Two papers accepted at [ICML '20](https://icml.cc/Conferences/2020/) (congrats Chris and Florian)
 
