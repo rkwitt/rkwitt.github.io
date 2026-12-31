@@ -196,7 +196,7 @@ Univ. of Salzburg
 
 ## Professional service
 
-- Area Chair (AC) for NeurIPS 2021-now, ICML 2021-now, AAAI 2023-now, ICLR 2025
+- Area Chair (AC) for NeurIPS 2021-now, ICML 2021-now, AAAI 2023-now, ICLR 2025-now, CVPR 2026
 - General Chair: OAGM/AAPR Workshop 2015 (Salzburg, Austria)
 - PC Chair: ACM IH & MMSEC 2014 (Salzburg, Austria)
 - Organized the *Biannual Austrian TDA Meeting* in 2022 (in Salzburg, Austria)
