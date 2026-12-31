@@ -11,6 +11,10 @@ I am a full professor for **machine learning** in the [Department of Artificial 
 
 ## News
 
+- **Dec. 2026**: Check out F. Graf's and P. Pellizzoni's new preprint *The Flood Complex: Sharper Guarantees and Faster Computation* which is now on [arXiv](https://arxiv.org/abs/2612.22594). Their improvements over our initial Flooder work enable PH computations on 3D point clouds of 10 million points in under a second.       
+
+- **June 2026**: New cool preprint about anomaly detection in multivariate time series in collaboration with Stefan Huber's group at the FH Salzburg: *Anomaly Detection for Sparse and Irregular Multivariate Time Series with Latent SDEs* on [arXiv](https://arxiv.org/abs/2606.18898). Congrats to Martin, Dominik, Florian and Stefan!       
+
 - **June 2026**: Our new preprint *Learning Topological Representations for Molecular Dynamics* is finally on [arXiv](https://arxiv.org/abs/2606.14737). Congrats to Dominik, Florian, and Martin!     
 
 - **Sep. 2025**: Happy to announce that our [flooder](https://github.com/plus-rkwitt/flooder) paper, entitled *The Flood Complex: Large-Scale Persistent Homology on Millions of Points* will be presented at [NeurIPS](https://neurips.cc/) this year in San Diego. Congrats to Florian, Paolo, Martin and Stefan!       

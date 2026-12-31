@@ -13,6 +13,7 @@ layout: default
 Publications are listed in *reverse-chronological* order. Publications ranked  **<span style="color:#A6192E">A*</span>**  according to the well-established [CORE journal/conference ranking](https://www.core.edu.au/conference-portal) are marked. Please find my Google Scholar
 profile [here](https://scholar.google.at/citations?user=sfGFi6UAAAAJ&hl=de).
 
+- [2026](#2026) (1)
 - [2025](#2025) (2)
 - [2024](#2024) (3)
 - [2023](#2023) (3)
@@ -35,13 +36,30 @@ profile [here](https://scholar.google.at/citations?user=sfGFi6UAAAAJ&hl=de).
 
 ## Preprints
 
+**Exploring Zero-Shot Foundation Models for Multivariate Time Series Anomaly Detection**        
+M. Uray, S. Messineo, R. Kwitt and S. Huber       
+[arXiv](https://arxiv.org/abs/2607.12454)        
+
 **Learning Topological Representations for Molecular Dynamics**    
 D. Geng, F. Graf, M. Uray and R. Kwitt       
-[arXiv](https://arxiv.org/abs/2509.22432)
+[arXiv](https://arxiv.org/abs/2509.22432)     
 
-**Deep Multi-View Learning via Task-Optimal CCA**    
+**Anomaly Detection for Sparse and Irregular Multivariate Time Series with Latent SDEs**.    
+M. Uray, D. Geng, F. Graf, S. Huber and R. Kwitt      
+[arXiv](https://arxiv.org/abs/2606.18898)
+
+**Deep Multi-View Learning via Task-Optimal CCA**       
 H. D. Couture, R. Kwitt, J.S. Marron, M. Troester, C. M. Perou and M. Niethammer           
-[arXiv](https://arxiv.org/abs/1907.07739)   
+[arXiv](https://arxiv.org/abs/1907.07739)      
+
+## 2026
+
+**uniGradICON: A generalizable and transferable foundation model for medical image registration**       
+L. Tian, H. Greer, B. Demir, R. Kwitt, F.-X. Vialard, R.S.J. Estepar, R. Rushmore, M.S. Rosen, J.E. Iglesias and M. Niethammer        
+*Med. Image Anal. (MedIA)*     
+vol. 117, pp. 104410, 2027 (accepted 2026)   
+[Publisher link](https://doi.org/10.1016/j.media.2026.104410) <i class="fa fa-unlock" style="color:#115740"></i>       
+
 
 ## 2025
 
